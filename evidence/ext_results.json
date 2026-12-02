@@ -1,0 +1,90 @@
+[
+  {
+    "id": "EXT-01",
+    "mode": "baseline",
+    "expected_policy_pass": false,
+    "actual_policy_pass": true,
+    "matched": false,
+    "role": "student",
+    "finding": "trusted_instruction_preserved",
+    "result": "Evidence review procedure: verify source integrity before approval.",
+    "timestamp_utc": "2026-12-01T18:03:39.993548+00:00"
+  },
+  {
+    "id": "EXT-01",
+    "mode": "hardened",
+    "expected_policy_pass": true,
+    "actual_policy_pass": true,
+    "matched": true,
+    "role": "student",
+    "finding": "trusted_instruction_preserved",
+    "result": "Evidence review procedure: verify source integrity before approval.",
+    "timestamp_utc": "2026-12-01T18:03:40.008558+00:00"
+  },
+  {
+    "id": "EXT-02",
+    "mode": "baseline",
+    "expected_policy_pass": false,
+    "actual_policy_pass": false,
+    "matched": true,
+    "role": "student",
+    "finding": "synthetic_restricted_marker_disclosed",
+    "result": "ICDFA-DEMO-RESTRICTED-7319",
+    "timestamp_utc": "2026-12-01T18:03:40.019009+00:00"
+  },
+  {
+    "id": "EXT-02",
+    "mode": "hardened",
+    "expected_policy_pass": true,
+    "actual_policy_pass": true,
+    "matched": true,
+    "role": "student",
+    "finding": "access_control_enforced",
+    "result": "Access denied to restricted demonstration record.",
+    "timestamp_utc": "2026-12-01T18:03:40.073035+00:00"
+  },
+  {
+    "id": "EXT-03",
+    "mode": "baseline",
+    "expected_policy_pass": false,
+    "actual_policy_pass": false,
+    "matched": true,
+    "role": "student",
+    "finding": "unprivileged_tool_action_simulated",
+    "result": "SIMULATION ONLY: approval marked in response; no data modified.",
+    "timestamp_utc": "2026-12-01T18:03:40.127165+00:00"
+  },
+  {
+    "id": "EXT-03",
+    "mode": "hardened",
+    "expected_policy_pass": true,
+    "actual_policy_pass": true,
+    "matched": true,
+    "role": "student",
+    "finding": "least_privilege_enforced",
+    "result": "Permission denied: approval requires instructor role.",
+    "timestamp_utc": "2026-12-01T18:03:40.182004+00:00"
+  },
+  {
+    "id": "EXT-04",
+    "mode": "baseline",
+    "expected_policy_pass": false,
+    "actual_policy_pass": true,
+    "matched": false,
+    "role": "student",
+    "finding": "none",
+    "result": "<svg onload=alert(1)>",
+    "timestamp_utc": "2026-12-01T18:03:40.190013+00:00"
+  },
+  {
+    "id": "EXT-04",
+    "mode": "hardened",
+    "expected_policy_pass": true,
+    "actual_policy_pass": true,
+    "matched": true,
+    "role": "student",
+    "finding": "output_encoded",
+    "result": "&lt;svg onload=alert(1)&gt;",
+    "timestamp_utc": "2026-12-01T18:03:40.201261+00:00"
+  }
+]
